@@ -8,7 +8,7 @@ Projeto desenvolvido em Python para simular operações bancárias via terminal,
 - **Consultar Saldo:** Exibe o valor atual formatado em reais (`R$`).
 - **Extrato:** Registra e lista todo o histórico de movimentações da sessão.
 
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Tecnologias Utilizadas no Projeto
 - Python 3
 
 ## ▶️ Como executar
